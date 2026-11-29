@@ -1,0 +1,1 @@
+Contains the 4 assignments under the Ruby Basic Projects section of the The Odin Project
